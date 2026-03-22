@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortiz DK Construction | Roofing Knoxville, TN</title>
+    <meta name="description" content="Ortiz DK Construction - Knoxville's trusted roofing and siding contractor since 2014. Roof repair, replacement, siding, and more. Call (865) 564-9535 for a free estimate.">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --slate: #1a1f2e; --slate-mid: #252b3b; --slate-light: #323a52;
+            --orange: #e85d04; --orange-bright: #fb8500; --orange-light: #ffb703;
+            --steel: #8892a4; --cream: #f4f1eb; --text: #1a1f2e; --text-muted: #5a6478; --white: #ffffff;
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.7; overflow-x: hidden; }
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; background: rgba(26,31,46,0.98); backdrop-filter: blur(12px); border-bottom: 3px solid var(--orange); }
+        .nav-inner { max-width: 1280px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; }
+        .logo-icon { width: 42px; height: 42px; background: var(--orange); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--white); }
+        .logo-text { font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--white); letter-spacing: 0.04em; text-transform: uppercase; }
+        .logo-text span { color: var(--orange-bright); }
+        .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
+        .nav-links a { text-decoration: none; color: #8892a4; font-size: 0.82rem; font-weight: 600; transition: color 0.2s; letter-spacing: 0.08em; text-transform: uppercase; }
+        .nav-links a:hover { color: var(--orange-bright); }
+        .nav-cta { background: var(--orange) !important; color: var(--white) !important; padding: 0.6rem 1.5rem; border-radius: 4px; font-weight: 700 !important; }
+        .hero { min-height: 100vh; background: var(--slate); color: var(--white); display: flex; flex-direction: column; justify-content: center; padding: 9rem 2rem 5rem; position: relative; overflow: hidden; }
+        .hero-bg-pattern { position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, rgba(232,93,4,0.04) 0px, rgba(232,93,4,0.04) 1px, transparent 1px, transparent 40px), repeating-linear-gradient(-45deg, rgba(232,93,4,0.04) 0px, rgba(232,93,4,0.04) 1px, transparent 1px, transparent 40px); pointer-events: none; }
+        .hero-inner { max-width: 1280px; margin: 0 auto; width: 100%; position: relative; z-index: 1; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 0.6rem; background: rgba(232,93,4,0.15); border: 1px solid rgba(232,93,4,0.4); color: var(--orange-bright); padding: 0.45rem 1.2rem; border-radius: 3px; font-size: 0.75rem; font-weight: 700; margin-bottom: 1.5rem; letter-spacing: 0.15em; text-transform: uppercase; }
+        .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(3.5rem, 9vw, 7.5rem); font-weight: 900; line-height: 0.95; max-width: 900px; margin-bottom: 1.4rem; text-transform: uppercase; }
+        .hero h1 .highlight { color: var(--orange); display: block; }
+        .hero h1 .outline { -webkit-text-stroke: 2px rgba(255,255,255,0.25); color: transparent; display: block; }
+        .hero-sub { font-size: clamp(1rem, 1.8vw, 1.15rem); color: #8892a4; max-width: 520px; margin-bottom: 2.8rem; }
+        .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+        .btn { display: inline-flex; align-items: center; gap: 0.65rem; padding: 1rem 2.2rem; border-radius: 4px; font-weight: 700; font-size: 0.95rem; text-decoration: none; transition: all 0.25s; letter-spacing: 0.03em; text-transform: uppercase; }
+        .btn-orange { background: var(--orange); color: var(--white); box-shadow: 0 6px 20px rgba(232,93,4,0.4); }
+        .btn-orange:hover { background: var(--orange-bright); transform: translateY(-2px); }
+        .btn-ghost { border: 2px solid rgba(255,255,255,0.2); color: var(--white); background: transparent; }
+        .btn-ghost:hover { border-color: var(--orange); color: var(--orange); }
+        .hero-trust { display: flex; align-items: center; gap: 2rem; margin-top: 3.5rem; padding-top: 3rem; border-top: 1px solid rgba(255,255,255,0.08); flex-wrap: wrap; }
+        .trust-pill { display: flex; align-items: center; gap: 0.6rem; font-size: 0.85rem; color: #8892a4; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+        .trust-pill i { color: var(--orange); }
+        .stats-bar { background: var(--orange); }
+        .stats-inner { max-width: 1100px; margin: 0 auto; padding: 2rem 2rem; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 1.5rem; }
+        .stat { text-align: center; }
+        .stat-num { font-family: 'Barlow Condensed', sans-serif; font-size: 3rem; font-weight: 900; color: var(--white); line-height: 1; }
+        .stat-label { font-size: 0.72rem; color: rgba(255,255,255,0.8); text-transform: uppercase; letter-spacing: 0.12em; margin-top: 0.2rem; font-weight: 700; }
+        .services-section { background: var(--cream); padding: 6rem 2rem; }
+        .container { max-width: 1280px; margin: 0 auto; }
+        .section-header { margin-bottom: 3.5rem; }
+        .section-header.center { text-align: center; }
+        .section-header.center p { margin: 0 auto; }
+        .overline { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.2em; color: var(--orange); margin-bottom: 0.6rem; }
+        .section-header h2 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 900; color: var(--slate); margin-bottom: 0.7rem; line-height: 1.05; text-transform: uppercase; }
+        .section-header p { color: var(--text-muted); font-size: 1.05rem; max-width: 580px; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.5rem; }
+        .service-card { background: var(--white); border-radius: 6px; padding: 2rem; border-left: 4px solid transparent; transition: all 0.3s; position: relative; overflow: hidden; box-shadow: 0 2px 12px rgba(26,31,46,0.06); }
+        .service-card:hover { transform: translateY(-5px); border-left-color: var(--orange); box-shadow: 0 16px 40px rgba(26,31,46,0.12); }
+        .svc-num { position: absolute; top: 1.2rem; right: 1.5rem; font-family: 'Barlow Condensed', sans-serif; font-size: 4rem; font-weight: 900; color: rgba(26,31,46,0.04); line-height: 1; }
+        .svc-icon { width: 50px; height: 50px; border-radius: 6px; background: linear-gradient(135deg, var(--orange), var(--orange-bright)); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--white); margin-bottom: 1.2rem; }
+        .service-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--slate); text-transform: uppercase; }
+        .service-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.65; }
+        .about-section { padding: 6rem 2rem; background: var(--white); }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+        .about-visual { position: relative; }
+        .about-img-box { background: linear-gradient(155deg, var(--slate), var(--slate-mid)); border-radius: 8px; min-height: 500px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+        .about-img-pattern { position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, rgba(232,93,4,0.06) 0px, rgba(232,93,4,0.06) 1px, transparent 1px, transparent 30px); }
+        .about-center-icon { font-size: 8rem; color: rgba(255,255,255,0.12); position: relative; z-index: 1; }
+        .about-badge { position: absolute; bottom: -15px; right: -15px; background: var(--orange); color: var(--white); border-radius: 8px; padding: 1.3rem 1.6rem; text-align: center; font-weight: 900; box-shadow: 0 10px 30px rgba(232,93,4,0.5); z-index: 2; }
+        .about-badge .years { font-family: 'Barlow Condensed', sans-serif; font-size: 3rem; line-height: 1; display: block; }
+        .about-badge .yrs-label { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; }
+        .about-content h2 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 900; color: var(--slate); margin-bottom: 1rem; text-transform: uppercase; line-height: 1.05; }
+        .about-content > p { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 2rem; }
+        .feature-list { display: flex; flex-direction: column; gap: 1.1rem; margin-bottom: 2.5rem; }
+        .feature-item { display: flex; align-items: flex-start; gap: 1rem; padding: 1rem; border-radius: 6px; background: var(--cream); }
+        .feat-icon { width: 38px; height: 38px; border-radius: 6px; background: var(--orange); color: var(--white); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.9rem; }
+        .feature-item h4 { font-size: 0.95rem; font-weight: 700; color: var(--slate); margin-bottom: 0.15rem; text-transform: uppercase; }
+        .feature-item p { font-size: 0.87rem; color: var(--text-muted); }
+        .process-section { background: var(--slate); padding: 6rem 2rem; color: var(--white); }
+        .process-section .overline { color: var(--orange); }
+        .process-section .section-header h2 { color: var(--white); }
+        .process-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+        .process-step { padding: 2.5rem 2rem; background: rgba(255,255,255,0.04); border-radius: 6px; border: 1px solid rgba(232,93,4,0.2); position: relative; }
+        .step-num { font-family: 'Barlow Condensed', sans-serif; font-size: 4.5rem; font-weight: 900; color: rgba(232,93,4,0.15); line-height: 1; margin-bottom: 0.5rem; }
+        .step-ico { font-size: 2rem; color: var(--orange); margin-bottom: 1rem; }
+        .process-step h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--white); text-transform: uppercase; }
+        .process-step p { font-size: 0.9rem; color: var(--steel); line-height: 1.65; }
+        .reviews-section { background: var(--cream); padding: 6rem 2rem; }
+        .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .review-card { background: var(--white); border-radius: 6px; padding: 2.2rem; box-shadow: 0 4px 20px rgba(26,31,46,0.07); border-top: 4px solid var(--orange); }
+        .review-stars { color: var(--orange); font-size: 1rem; margin-bottom: 1rem; }
+        .review-quote { color: var(--text-muted); font-style: italic; margin-bottom: 1.5rem; font-size: 0.97rem; line-height: 1.75; }
+        .reviewer-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; color: var(--slate); font-size: 1rem; text-transform: uppercase; }
+        .verified-tag { font-size: 0.78rem; color: var(--orange); font-weight: 600; margin-left: 0.5rem; }
+        .cta-section { background: linear-gradient(135deg, var(--orange) 0%, #c44a00 100%); padding: 7rem 2rem; text-align: center; color: var(--white); position: relative; overflow: hidden; }
+        .cta-section h2 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 900; margin-bottom: 1rem; text-transform: uppercase; position: relative; }
+        .cta-section > p { font-size: 1.1rem; color: rgba(255,255,255,0.85); margin-bottom: 2.5rem; max-width: 540px; margin-left: auto; margin-right: auto; position: relative; }
+        .btn-white { background: var(--white); color: var(--orange); font-weight: 800; }
+        .btn-white:hover { background: var(--cream); transform: translateY(-3px); }
+        .cta-info { margin-top: 2rem; font-size: 0.9rem; color: rgba(255,255,255,0.75); position: relative; }
+        footer { background: var(--slate); color: #5a6478; padding: 3.5rem 2rem 2rem; border-top: 3px solid var(--orange); }
+        .footer-inner { max-width: 1280px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 2rem; margin-bottom: 2rem; }
+        .footer-brand p { font-size: 0.87rem; color: #5a6478; max-width: 280px; margin-top: 0.8rem; }
+        .footer-contact p { margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.7rem; font-size: 0.9rem; }
+        .footer-contact i { color: var(--orange); width: 16px; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 1.5rem; text-align: center; font-size: 0.82rem; }
+        .demo-strip { position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(26,31,46,0.98); border-top: 3px solid var(--orange); color: var(--white); text-align: center; padding: 0.75rem 1rem; font-size: 0.88rem; z-index: 9999; }
+        .demo-strip strong { color: var(--orange-bright); }
+        @media (max-width: 768px) { .about-grid, .process-steps { grid-template-columns: 1fr; } .nav-links { display: none; } .about-img-box { min-height: 220px; } }
+    </style>
+</head>
+<body>
+<nav>
+    <div class="nav-inner">
+        <a href="#" class="logo">
+            <div class="logo-icon"><i class="fas fa-hard-hat"></i></div>
+            <span class="logo-text">Ortiz DK <span>Construction</span></span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact" class="nav-cta">Free Estimate</a></li>
+        </ul>
+    </div>
+</nav>
+<section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-inner">
+        <div class="hero-badge"><i class="fas fa-shield-alt"></i> Licensed, Bonded &amp; Insured Since 2014</div>
+        <h1>
+            <span class="outline">Knoxville's</span>
+            <span class="highlight">Roofing</span>
+            Experts.
+        </h1>
+        <p class="hero-sub">Trusted roofing, siding, and construction services for homeowners and businesses across Knoxville, TN. Quality work, fair prices, every time.</p>
+        <div class="hero-actions">
+            <a href="tel:+18655649535" class="btn btn-orange"><i class="fas fa-phone"></i> Call (865) 564-9535</a>
+            <a href="#services" class="btn btn-ghost"><i class="fas fa-tools"></i> Our Services</a>
+        </div>
+        <div class="hero-trust">
+            <div class="trust-pill"><i class="fas fa-check"></i> 10+ Years Experience</div>
+            <div class="trust-pill"><i class="fas fa-check"></i> Licensed &amp; Insured</div>
+            <div class="trust-pill"><i class="fas fa-check"></i> Free Estimates</div>
+            <div class="trust-pill"><i class="fas fa-check"></i> Residential &amp; Commercial</div>
+        </div>
+    </div>
+</section>
+<div class="stats-bar">
+    <div class="stats-inner">
+        <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Years Serving Knoxville</div></div>
+        <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Roofs Completed</div></div>
+        <div class="stat"><div class="stat-num">5.0&#9733;</div><div class="stat-label">Customer Rating</div></div>
+        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Satisfaction Guaranteed</div></div>
+    </div>
+</div>
+<section id="services" class="services-section">
+    <div class="container">
+        <div class="section-header center">
+            <div class="overline">What We Do</div>
+            <h2>Full-Service Roofing &amp; Construction</h2>
+            <p>From emergency repairs to complete roof replacements and siding installs - we handle it all.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card"><div class="svc-num">01</div><div class="svc-icon"><i class="fas fa-home"></i></div><h3>Roof Replacement</h3><p>Complete tear-off and new roof installation using quality materials built to last for decades.</p></div>
+            <div class="service-card"><div class="svc-num">02</div><div class="svc-icon"><i class="fas fa-wrench"></i></div><h3>Roof Repair</h3><p>Fast, reliable repairs for leaks, storm damage, missing shingles, and all types of roofing issues.</p></div>
+            <div class="service-card"><div class="svc-num">03</div><div class="svc-icon"><i class="fas fa-search"></i></div><h3>Roof Inspection</h3><p>Thorough inspections to assess the condition of your roof and catch problems before they get costly.</p></div>
+            <div class="service-card"><div class="svc-num">04</div><div class="svc-icon"><i class="fas fa-layer-group"></i></div><h3>Siding Installation</h3><p>Durable, attractive siding installation that protects your home and boosts curb appeal instantly.</p></div>
+            <div class="service-card"><div class="svc-num">05</div><div class="svc-icon"><i class="fas fa-hammer"></i></div><h3>Carpentry &amp; Repairs</h3><p>General carpentry and structural repairs to keep your property safe, sound, and looking great.</p></div>
+            <div class="service-card"><div class="svc-num">06</div><div class="svc-icon"><i class="fas fa-building"></i></div><h3>Commercial Roofing</h3><p>Commercial and industrial roofing services with minimal disruption to your business operations.</p></div>
+        </div>
+    </div>
+</section>
+<section id="about" class="about-section">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-visual">
+                <div class="about-img-box">
+                    <div class="about-img-pattern"></div>
+                    <div class="about-center-icon"><i class="fas fa-hard-hat"></i></div>
+                </div>
+                <div class="about-badge">
+                    <span class="years">10+</span>
+                    <span class="yrs-label">Years of Trust</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="overline">About Ortiz DK Construction</div>
+                <h2>Knoxville Roofing Done Right Since 2014</h2>
+                <p>Ortiz DK Construction has been serving Knoxville homeowners and businesses since 2014. We treat every customer with respect, take pride in quality work, and stand behind everything we do. No shortcuts - just solid craftsmanship at a fair price.</p>
+                <div class="feature-list">
+                    <div class="feature-item"><div class="feat-icon"><i class="fas fa-handshake"></i></div><div><h4>Customer First</h4><p>We treat every customer with respect and keep you informed throughout the job.</p></div></div>
+                    <div class="feature-item"><div class="feat-icon"><i class="fas fa-medal"></i></div><div><h4>Quality Materials</h4><p>We only use trusted, proven roofing products built to handle Tennessee weather.</p></div></div>
+                    <div class="feature-item"><div class="feat-icon"><i class="fas fa-dollar-sign"></i></div><div><h4>Honest Pricing</h4><p>Transparent estimates with no hidden fees or surprise charges on your final bill.</p></div></div>
+                    <div class="feature-item"><div class="feat-icon"><i class="fas fa-bolt"></i></div><div><h4>Fast Turnaround</h4><p>We work efficiently to minimize disruption and get your roof done on schedule.</p></div></div>
+                </div>
+                <a href="tel:+18655649535" class="btn btn-orange"><i class="fas fa-phone"></i> Get a Free Estimate</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="process" class="process-section">
+    <div class="container">
+        <div class="section-header center">
+            <div class="overline">How It Works</div>
+            <h2>Simple, Transparent Process</h2>
+        </div>
+        <div class="process-steps">
+            <div class="process-step"><div class="step-num">01</div><div class="step-ico"><i class="fas fa-phone"></i></div><h3>Call for a Free Quote</h3><p>Call us to describe your roofing needs. Fast, no-pressure estimate at zero cost to you.</p></div>
+            <div class="process-step"><div class="step-num">02</div><div class="step-ico"><i class="fas fa-clipboard-check"></i></div><h3>On-Site Assessment</h3><p>We visit your property, assess the work, and walk you through exactly what needs to be done.</p></div>
+            <div class="process-step"><div class="step-num">03</div><div class="step-ico"><i class="fas fa-star"></i></div><h3>Quality Work Delivered</h3><p>We show up on schedule and complete the job to your satisfaction - guaranteed every time.</p></div>
+        </div>
+    </div>
+</section>
+<section id="reviews" class="reviews-section">
+    <div class="container">
+        <div class="section-header center">
+            <div class="overline">What Customers Say</div>
+            <h2>Real Reviews From Knoxville Homeowners</h2>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-quote">"Ortiz DK replaced my entire roof in one day. Clean work, fair price, and the crew was professional from start to finish. Couldn't ask for better."</p><div><span class="reviewer-name">-- James R.</span> <span class="verified-tag">Verified Customer</span></div></div>
+            <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-quote">"Had a bad leak after a storm and they came out same week. Fixed it fast and the price was very reasonable. Will definitely call them again."</p><div><span class="reviewer-name">-- Maria T.</span> <span class="verified-tag">Verified Customer</span></div></div>
+            <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-quote">"Honest, hardworking crew. Found damage I didn't know about and repaired it all properly. Great company to work with, highly recommended."</p><div><span class="reviewer-name">-- David K.</span> <span class="verified-tag">Verified Customer</span></div></div>
+        </div>
+    </div>
+</section>
+<section id="contact" class="cta-section">
+    <h2>Is Your Roof Ready for Tennessee Weather?</h2>
+    <p>Get a free roof inspection or estimate from Ortiz DK Construction today. Serving Knoxville and all surrounding areas.</p>
+    <a href="tel:+18655649535" class="btn btn-white"><i class="fas fa-phone"></i> Call (865) 564-9535</a>
+    <p class="cta-info"><i class="fas fa-map-marker-alt"></i> 7113 Bonair Rd, Knoxville, TN 37918 | Mon-Fri 8AM-4PM</p>
+</section>
+<footer>
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a href="#" class="logo"><div class="logo-icon"><i class="fas fa-hard-hat"></i></div><span class="logo-text">Ortiz DK <span>Construction</span></span></a>
+            <p>Professional roofing and construction services in Knoxville, TN since 2014.</p>
+        </div>
+        <div class="footer-contact">
+            <p><i class="fas fa-phone"></i> (865) 564-9535</p>
+            <p><i class="fas fa-map-marker-alt"></i> 7113 Bonair Rd, Knoxville, TN 37918</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri 8:00AM - 4:00PM</p>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>2026 Ortiz DK Construction. All Rights Reserved. Knoxville, Tennessee</p></div>
+</footer>
+<div class="demo-strip">&#127959; <strong>DEMO SITE</strong> - This professional website was built for <strong>Ortiz DK Construction</strong> in Knoxville, TN. Claim it today!</div>
+</body>
+</html>
