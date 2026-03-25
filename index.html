@@ -123,7 +123,7 @@
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Ortiz DK Construction",
-      "image": "",
+      "image": "https://youngstunners88.github.io/ortiz-dk-construction-website/logo.svg",
       "@id": "https://youngstunners88.github.io/ortiz-dk-construction-website/",
       "url": "https://youngstunners88.github.io/ortiz-dk-construction-website/",
       "telephone": "+1-865-564-9535",
@@ -161,7 +161,9 @@
 <nav>
     <div class="nav-inner">
         <a href="#" class="logo">
-            <div class="logo-icon"><i class="fas fa-hard-hat"></i></div>
+            <div class="logo-icon">
+              <img src="logo.svg" alt="Ortiz DK Construction logo" width="42" height="42">
+            </div>
             <span class="logo-text">Ortiz DK <span>Construction</span></span>
         </a>
         <ul class="nav-links">
@@ -282,12 +284,24 @@
         <div class="contact-form">
             <h3>Send us a message</h3>
             <form action="#" method="POST">
-                <input type="text" placeholder="Your name" required>
-                <input type="email" placeholder="Your email" required>
-                <input type="tel" placeholder="Your phone" required>
-                <textarea placeholder="Your message" required></textarea>
-                <button type="submit" class="btn btn-orange">Send Message</button>
-            </form>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="your.com" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+        </div>
+        <div class="form-group">
+          <label for="message">How can we help?</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe your roofing or siding needs..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-orange btn-wide">Send Message</button>
+</form>
         </div>
 </section>
 <footer>
